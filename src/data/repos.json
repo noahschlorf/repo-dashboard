@@ -1,0 +1,184 @@
+{
+  "repos": [
+    {
+      "id": "1",
+      "name": "Polymarket-Alpha",
+      "path": "/Users/noahschlorf/Desktop/Polymarket-Alpha",
+      "lastModified": "2026-01-05",
+      "description": "Full-stack prediction market analytics platform with 616+ tests",
+      "notes": "Polymarket Alpha - comprehensive prediction market analytics.\n\nBackend:\n- FastAPI server on port 8000\n- 616 unit tests with pytest\n- Full API coverage\n\nFrontend:\n- Next.js on port 3001\n- Production build ready\n\nCommands:\n- python -m pytest tests/ -v --tb=short\n- uvicorn src.api.main:app --host 0.0.0.0 --port 8000\n- cd frontend && npm run dev",
+      "tags": [
+        { "id": "t1", "name": "active", "color": "emerald" },
+        { "id": "t2", "name": "python", "color": "blue" },
+        { "id": "t3", "name": "next.js", "color": "cyan" },
+        { "id": "t4", "name": "polymarket", "color": "violet" }
+      ],
+      "checklist": [
+        { "id": "c1", "text": "Backend API complete", "completed": true, "category": "status" },
+        { "id": "c2", "text": "616+ tests passing", "completed": true, "category": "status" },
+        { "id": "c3", "text": "Frontend Next.js app", "completed": true, "category": "feature" },
+        { "id": "c4", "text": "API integration", "completed": true, "category": "feature" },
+        { "id": "c5", "text": "Production deployment", "completed": false, "category": "activity" }
+      ],
+      "createdAt": "2025-12-01"
+    },
+    {
+      "id": "2",
+      "name": "polymarket-pro",
+      "path": "/Users/noahschlorf/Desktop/polymarket-pro",
+      "lastModified": "2026-01-05",
+      "description": "Bloomberg-style prediction market terminal with whale tracking & arbitrage",
+      "notes": "Polymarket Pro - Bloomberg-style prediction market terminal.\n\nFeatures:\n- Whale tracking\n- Arbitrage scanning\n- Edge detection\n- Paper trading\n- Real data from Polymarket, Kalshi, PredictIt APIs\n\nStack:\n- Backend: FastAPI (port 8000)\n- Frontend: Next.js 14 (port 3000)\n- Docker Compose for deployment\n\nCommands:\n- cd backend && uvicorn app.main:app --reload\n- cd frontend && npm run dev\n- docker-compose up -d",
+      "tags": [
+        { "id": "t5", "name": "active", "color": "emerald" },
+        { "id": "t6", "name": "python", "color": "blue" },
+        { "id": "t7", "name": "next.js", "color": "cyan" },
+        { "id": "t8", "name": "polymarket", "color": "violet" },
+        { "id": "t9", "name": "trading", "color": "amber" }
+      ],
+      "checklist": [
+        { "id": "c6", "text": "Whale tracking system", "completed": true, "category": "feature" },
+        { "id": "c7", "text": "Arbitrage scanner", "completed": true, "category": "feature" },
+        { "id": "c8", "text": "Edge detection", "completed": true, "category": "feature" },
+        { "id": "c9", "text": "Paper trading", "completed": true, "category": "feature" },
+        { "id": "c10", "text": "Multi-platform API integration", "completed": true, "category": "feature" },
+        { "id": "c11", "text": "Docker deployment", "completed": true, "category": "feature" },
+        { "id": "c12", "text": "Live trading", "completed": false, "category": "activity" }
+      ],
+      "createdAt": "2025-12-15"
+    },
+    {
+      "id": "3",
+      "name": "polymarket-terminal",
+      "path": "/Users/noahschlorf/polymarket-terminal",
+      "lastModified": "2026-01-05",
+      "description": "Next.js terminal app for Polymarket with Jest tests",
+      "notes": "Polymarket Terminal - Next.js application.\n\nCommands:\n- npm ci (clean install)\n- npm run lint (ESLint)\n- npx tsc --noEmit (TypeScript check)\n- npm test (Jest)\n- npm run test:coverage\n\nStack:\n- Next.js\n- TypeScript\n- Jest for testing",
+      "tags": [
+        { "id": "t10", "name": "next.js", "color": "cyan" },
+        { "id": "t11", "name": "typescript", "color": "blue" },
+        { "id": "t12", "name": "polymarket", "color": "violet" }
+      ],
+      "checklist": [
+        { "id": "c13", "text": "Next.js setup", "completed": true, "category": "status" },
+        { "id": "c14", "text": "TypeScript configuration", "completed": true, "category": "status" },
+        { "id": "c15", "text": "Jest test suite", "completed": true, "category": "feature" },
+        { "id": "c16", "text": "ESLint configuration", "completed": true, "category": "feature" },
+        { "id": "c17", "text": "CI/CD setup", "completed": false, "category": "activity" }
+      ],
+      "createdAt": "2025-12-20"
+    },
+    {
+      "id": "4",
+      "name": "polymarket-backtest",
+      "path": "/Users/noahschlorf/polymarket-backtest",
+      "lastModified": "2026-01-05",
+      "description": "Market making backtest framework with paper trading API",
+      "notes": "Polymarket Backtest & Paper Trading Framework.\n\nCore Modules:\n- market_making.py - Market making strategy\n- fill_probability.py - Fill probability models\n- backtest_engine.py - General backtest engine\n- mm_backtest_engine.py - Market making backtest\n- data_fetcher.py - Polymarket API integration\n- order_book.py - Order book simulation\n- edge_quantification.py\n- regime_detection.py\n- statistical_validation.py\n\nAPI:\n- FastAPI with WebSocket\n- Paper trading engine\n- SQLAlchemy models\n\nCommands:\n- python run_backtest.py\n- python run_mm_backtest.py",
+      "tags": [
+        { "id": "t13", "name": "python", "color": "blue" },
+        { "id": "t14", "name": "trading", "color": "amber" },
+        { "id": "t15", "name": "polymarket", "color": "violet" },
+        { "id": "t16", "name": "backtest", "color": "rose" }
+      ],
+      "checklist": [
+        { "id": "c18", "text": "Market making strategy", "completed": true, "category": "feature" },
+        { "id": "c19", "text": "Fill probability models", "completed": true, "category": "feature" },
+        { "id": "c20", "text": "Backtest engines", "completed": true, "category": "feature" },
+        { "id": "c21", "text": "Order book simulation", "completed": true, "category": "feature" },
+        { "id": "c22", "text": "Paper trading API", "completed": true, "category": "feature" },
+        { "id": "c23", "text": "WebSocket support", "completed": true, "category": "feature" },
+        { "id": "c24", "text": "Live performance testing", "completed": false, "category": "activity" }
+      ],
+      "createdAt": "2025-12-10"
+    },
+    {
+      "id": "5",
+      "name": "polymarket-copy-trading",
+      "path": "/Users/noahschlorf/polymarket-copy-trading",
+      "lastModified": "2026-01-05",
+      "description": "Whale tracking and signal generation copy trading framework",
+      "notes": "Polymarket Copy Trading Framework.\n\nFeatures:\n- Whale tracking\n- Signal generation\n- Copy trading automation\n\nStack:\n- Python 3.11+\n- pip with pyproject.toml\n- pytest for testing\n- ruff for linting\n- mypy for type checking\n- black for formatting\n\nCommands:\n- pip install -e \".[dev]\" (dev install)\n- ruff check src tests (lint)\n- pytest (tests)",
+      "tags": [
+        { "id": "t17", "name": "python", "color": "blue" },
+        { "id": "t18", "name": "trading", "color": "amber" },
+        { "id": "t19", "name": "polymarket", "color": "violet" }
+      ],
+      "checklist": [
+        { "id": "c25", "text": "Whale tracking system", "completed": true, "category": "feature" },
+        { "id": "c26", "text": "Signal generation", "completed": true, "category": "feature" },
+        { "id": "c27", "text": "pytest test suite", "completed": true, "category": "feature" },
+        { "id": "c28", "text": "Type checking with mypy", "completed": true, "category": "feature" },
+        { "id": "c29", "text": "Automated copy trading", "completed": false, "category": "activity" }
+      ],
+      "createdAt": "2025-12-05"
+    },
+    {
+      "id": "6",
+      "name": "GetWiggled",
+      "path": "/Users/noahschlorf/Desktop/GetWiggled",
+      "lastModified": "2026-01-05",
+      "description": "Free iOS app that converts photos into wigglegrams (animated stereo GIFs)",
+      "notes": "GetWiggled - iOS Wigglegram Generator.\n\nFeatures:\n- Convert photos to wigglegrams\n- Similar to Nishika 3D camera output\n- Runs entirely on-device\n- No external paid APIs\n\nArchitecture:\n- SwiftUI + Core Data with Service Layer\n- Views (SwiftUI) → ViewModels → Services → Core Data/Files\n\nCore Data Entities:\n- SourceImage - Original photos with depth map cache\n- Wigglegram - Generated wigglegrams with intensity/speed\n- WiggleFrame - Individual animation frames\n\nBuild:\n- xcodebuild -project GetWiggled.xcodeproj -scheme GetWiggled -destination 'platform=iOS Simulator,name=iPhone 16' build",
+      "tags": [
+        { "id": "t20", "name": "ios", "color": "cyan" },
+        { "id": "t21", "name": "swift", "color": "orange" },
+        { "id": "t22", "name": "app", "color": "emerald" }
+      ],
+      "checklist": [
+        { "id": "c30", "text": "SwiftUI interface", "completed": true, "category": "status" },
+        { "id": "c31", "text": "Core Data models", "completed": true, "category": "feature" },
+        { "id": "c32", "text": "Photo to wigglegram conversion", "completed": true, "category": "feature" },
+        { "id": "c33", "text": "Depth map generation", "completed": true, "category": "feature" },
+        { "id": "c34", "text": "On-device processing", "completed": true, "category": "feature" },
+        { "id": "c35", "text": "App Store submission", "completed": false, "category": "activity" }
+      ],
+      "createdAt": "2025-12-01"
+    },
+    {
+      "id": "7",
+      "name": "ft_userdata",
+      "path": "/Users/noahschlorf/ft_userdata",
+      "lastModified": "2026-01-05",
+      "description": "Freqtrade user data, configs, and ML-powered trading strategies",
+      "notes": "FreqAI Reinforcement Learning trading strategy development.\n\nRecent work with Claude:\n- Enabled FreqAI RL workflow for automated trading\n- Configured Makefile for BinanceUS data integration\n- Built NNFX BTC RL strategy with custom indicators\n- Implemented walk-forward optimization (WFO) script\n- Refreshed BTCLongLeverage 15m data\n\nStrategy components:\n- Base NNFX strategy framework\n- Custom indicators module (indicators.py)\n- Parameter optimization (params.py)\n- Docker configuration for deployment",
+      "tags": [
+        { "id": "t23", "name": "trading", "color": "amber" },
+        { "id": "t24", "name": "python", "color": "blue" },
+        { "id": "t25", "name": "freqtrade", "color": "violet" },
+        { "id": "t26", "name": "ml", "color": "rose" }
+      ],
+      "checklist": [
+        { "id": "c36", "text": "Repository guidelines documented", "completed": true, "category": "status" },
+        { "id": "c37", "text": "FreqAI RL workflow enabled", "completed": true, "category": "status" },
+        { "id": "c38", "text": "BinanceUS data integration via Makefile", "completed": true, "category": "feature" },
+        { "id": "c39", "text": "NNFX base strategy framework", "completed": true, "category": "feature" },
+        { "id": "c40", "text": "Custom indicators module", "completed": true, "category": "feature" },
+        { "id": "c41", "text": "Walk-forward optimization script", "completed": true, "category": "feature" },
+        { "id": "c42", "text": "Backtesting and performance analysis", "completed": false, "category": "activity" }
+      ],
+      "createdAt": "2025-12-01"
+    },
+    {
+      "id": "8",
+      "name": "Project Dashboard",
+      "path": "/Users/noahschlorf/Desktop/Project Dashboard/repo-dashboard",
+      "lastModified": "2026-01-05",
+      "description": "This dashboard - Next.js app for tracking Claude coding sessions",
+      "notes": "Terminal Noir themed dashboard built with Next.js 16, TypeScript, Tailwind CSS, and Framer Motion.\n\nKey features:\n- Repo cards with expandable checklists (status/features/activity)\n- Tag system with color coding\n- Notes editor per repo\n- Terminal path copy functionality\n- Search and filter capabilities\n- Grid/list view toggle\n- Stats overview",
+      "tags": [
+        { "id": "t27", "name": "active", "color": "emerald" },
+        { "id": "t28", "name": "next.js", "color": "cyan" },
+        { "id": "t29", "name": "typescript", "color": "blue" }
+      ],
+      "checklist": [
+        { "id": "c43", "text": "Dashboard UI complete", "completed": true, "category": "status" },
+        { "id": "c44", "text": "Repo cards with checklists", "completed": true, "category": "feature" },
+        { "id": "c45", "text": "Notes and tags system", "completed": true, "category": "feature" },
+        { "id": "c46", "text": "LocalStorage persistence", "completed": true, "category": "feature" },
+        { "id": "c47", "text": "All Claude projects added", "completed": true, "category": "activity" }
+      ],
+      "createdAt": "2026-01-05"
+    }
+  ]
+}
