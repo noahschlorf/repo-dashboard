@@ -52,19 +52,18 @@
       "name": "polymarket-terminal",
       "path": "/Users/noahschlorf/polymarket-terminal",
       "lastModified": "2026-01-05",
-      "description": "Next.js terminal app for Polymarket with Jest tests",
-      "notes": "Polymarket Terminal - Next.js application.\n\nCommands:\n- npm ci (clean install)\n- npm run lint (ESLint)\n- npx tsc --noEmit (TypeScript check)\n- npm test (Jest)\n- npm run test:coverage\n\nStack:\n- Next.js\n- TypeScript\n- Jest for testing",
+      "description": "[ARCHIVED] Earlier terminal iteration - superseded by polymarket-pro",
+      "notes": "ARCHIVED - Superseded by polymarket-pro which has all these features plus whale tracking, arbitrage scanning, edge detection, and multi-platform API support.\n\nOriginal stack:\n- Next.js\n- TypeScript\n- Jest for testing\n\nConsider migrating any unique code to polymarket-pro.",
       "tags": [
-        { "id": "t10", "name": "next.js", "color": "cyan" },
-        { "id": "t11", "name": "typescript", "color": "blue" },
-        { "id": "t12", "name": "polymarket", "color": "violet" }
+        { "id": "t10", "name": "archived", "color": "rose" },
+        { "id": "t11", "name": "polymarket", "color": "violet" }
       ],
       "checklist": [
         { "id": "c13", "text": "Next.js setup", "completed": true, "category": "status" },
         { "id": "c14", "text": "TypeScript configuration", "completed": true, "category": "status" },
         { "id": "c15", "text": "Jest test suite", "completed": true, "category": "feature" },
         { "id": "c16", "text": "ESLint configuration", "completed": true, "category": "feature" },
-        { "id": "c17", "text": "CI/CD setup", "completed": false, "category": "activity" }
+        { "id": "c17", "text": "Migrate unique code to polymarket-pro", "completed": false, "category": "activity" }
       ],
       "createdAt": "2025-12-20"
     },
